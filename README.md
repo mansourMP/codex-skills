@@ -1,75 +1,75 @@
-# Codex Skills
+# Codex Skills Portfolio
 
-A collection of practical Codex skills for real operator workflows.
+Public Codex skills workspace for practical, reusable, GitHub-publishable skills.
 
-## Agent Operations
+Path:
+- `/Users/mansur/codex skills from me`
 
-skills["telegram-agent-ops"] — Build and debug Telegram-based agent workflows and bot operations.
+This workspace is intentionally separate from any private product repo. The goal is to maintain a portfolio of public skills that reflect real operational use rather than generic AI theory.
 
-cp -r telegram-agent-ops ~/.codex/skills/
+## What Is Here
 
-skills["local-agent-runtime-debug"] — Debug local agent runtimes, worker claim failures, and queued-run issues.
+This workspace currently contains **16 open-source-ready skills**.
 
-cp -r local-agent-runtime-debug ~/.codex/skills/
+### Core Agent Operations
+- `local-agent-runtime-debug`
+- `telegram-agent-ops`
+- `agent-connector-smoke-test`
+- `agent-launch-readiness`
+- `approval-policy-designer`
 
-skills["agent-connector-smoke-test"] — Smoke-test connectors end-to-end: auth, read access, and safe write checks.
+### Team Workflow Skills
+- `business-ai-onboarding`
+- `codex-for-ops-teams`
+- `codex-for-accounting-workflows`
+- `customer-support-triage`
+- `meeting-to-execution`
+- `incident-comms-drafter`
 
-cp -r agent-connector-smoke-test ~/.codex/skills/
+### Remote Control And Companion Skills
+- `remote-ops-control`
+- `telegram-inbox-copilot`
+- `telegram-remote-agent`
+- `local-companion-setup`
 
-skills["remote-ops-control"] — Operate remote systems with staged diagnostics, approval-gated actions, and rollback.
+### Planning And Prioritization
+- `next-move-planner`
 
-cp -r remote-ops-control ~/.codex/skills/
+## Recommended First Release Wave
 
-## Planning & Approvals
+Start by publishing:
 
-skills["next-move-planner"] — Choose the highest-leverage next step and draft the next clean prompt.
+1. `local-agent-runtime-debug`
+2. `telegram-agent-ops`
+3. `agent-connector-smoke-test`
+4. `codex-for-ops-teams`
+5. `remote-ops-control`
 
-cp -r next-move-planner ~/.codex/skills/
+This first wave shows runtime depth, connector realism, practical operations value, and differentiated experience.
 
-skills["approval-policy-designer"] — Design clear approval rules: auto-run, ask-first, or blocked.
+## Repo Naming Pattern
 
-cp -r approval-policy-designer ~/.codex/skills/
+Use:
+- `codex-skill-<skill-name>`
 
-skills["agent-launch-readiness"] — Run a GO / NO-GO launch review before real users touch your agent.
+Examples:
+- `codex-skill-local-agent-runtime-debug`
+- `codex-skill-telegram-agent-ops`
+- `codex-skill-codex-for-ops-teams`
+- `codex-skill-remote-ops-control`
 
-cp -r agent-launch-readiness ~/.codex/skills/
+## Publishing Notes
 
-## Ops & Business Workflows
+- Each skill folder is intended to become its own GitHub repo.
+- Each real skill includes `SKILL.md`, `README.md`, `LICENSE`, and `agents/openai.yaml`.
+- Some skills also include `references/` and `scripts/` where that adds real operational value.
 
-skills["codex-for-ops-teams"] — Inbox triage, follow-up drafts, task breakdown, handoffs, and summaries.
+## Workspace Rule
 
-cp -r codex-for-ops-teams ~/.codex/skills/
+Keep this folder public-safe:
+- no private product internals
+- no private infrastructure assumptions
+- no hype-only skills
+- no vague duplicates
 
-skills["codex-for-accounting-workflows"] — Safe accounting-support workflows: finance triage and draft-first prep.
-
-cp -r codex-for-accounting-workflows ~/.codex/skills/
-
-skills["customer-support-triage"] — Turn messy support queues into priorities, draft replies, and handoff notes.
-
-cp -r customer-support-triage ~/.codex/skills/
-
-skills["meeting-to-execution"] — Convert meeting notes into decisions, tasks, owners, and follow-up drafts.
-
-cp -r meeting-to-execution ~/.codex/skills/
-
-skills["incident-comms-drafter"] — Draft incident updates, customer-safe messages, and post-mortems.
-
-cp -r incident-comms-drafter ~/.codex/skills/
-
-skills["business-ai-onboarding"] — Onboard non-technical teams to AI workflows with trust and rollout planning.
-
-cp -r business-ai-onboarding ~/.codex/skills/
-
-## Telegram
-
-skills["telegram-inbox-copilot"] — Telegram message triage, reply drafts, summaries, and approval-aware responses.
-
-cp -r telegram-inbox-copilot ~/.codex/skills/
-
-skills["telegram-remote-agent"] — Use Telegram as the control surface for Codex remote workflows.
-
-cp -r telegram-remote-agent ~/.codex/skills/
-
-skills["local-companion-setup"] — Design the local companion behind safe Codex remote control with audit logs.
-
-cp -r local-companion-setup ~/.codex/skills/
+Use [CONTEXT.md](/Users/mansur/codex%20skills%20from%20me/CONTEXT.md) as the detailed handoff file.
