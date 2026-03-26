@@ -1,0 +1,48 @@
+[submodule "agent-connector-smoke-test"]
+	path = agent-connector-smoke-test
+	url = https://github.com/mansourMP/codex-skill-agent-connector-smoke-test.git
+[submodule "agent-launch-readiness"]
+	path = agent-launch-readiness
+	url = https://github.com/mansourMP/codex-skill-agent-launch-readiness.git
+[submodule "approval-policy-designer"]
+	path = approval-policy-designer
+	url = https://github.com/mansourMP/codex-skill-approval-policy-designer.git
+[submodule "business-ai-onboarding"]
+	path = business-ai-onboarding
+	url = https://github.com/mansourMP/codex-skill-business-ai-onboarding.git
+[submodule "codex-for-accounting-workflows"]
+	path = codex-for-accounting-workflows
+	url = https://github.com/mansourMP/codex-skill-codex-for-accounting-workflows.git
+[submodule "codex-for-ops-teams"]
+	path = codex-for-ops-teams
+	url = https://github.com/mansourMP/codex-skill-codex-for-ops-teams.git
+[submodule "customer-support-triage"]
+	path = customer-support-triage
+	url = https://github.com/mansourMP/codex-skill-customer-support-triage.git
+[submodule "incident-comms-drafter"]
+	path = incident-comms-drafter
+	url = https://github.com/mansourMP/codex-skill-incident-comms-drafter.git
+[submodule "local-agent-runtime-debug"]
+	path = local-agent-runtime-debug
+	url = https://github.com/mansourMP/codex-skill-local-agent-runtime-debug.git
+[submodule "local-companion-setup"]
+	path = local-companion-setup
+	url = https://github.com/mansourMP/codex-skill-local-companion-setup.git
+[submodule "meeting-to-execution"]
+	path = meeting-to-execution
+	url = https://github.com/mansourMP/codex-skill-meeting-to-execution.git
+[submodule "next-move-planner"]
+	path = next-move-planner
+	url = https://github.com/mansourMP/codex-skill-next-move-planner.git
+[submodule "remote-ops-control"]
+	path = remote-ops-control
+	url = https://github.com/mansourMP/codex-skill-remote-ops-control.git
+[submodule "telegram-agent-ops"]
+	path = telegram-agent-ops
+	url = https://github.com/mansourMP/codex-skill-telegram-agent-ops.git
+[submodule "telegram-inbox-copilot"]
+	path = telegram-inbox-copilot
+	url = https://github.com/mansourMP/codex-skill-telegram-inbox-copilot.git
+[submodule "telegram-remote-agent"]
+	path = telegram-remote-agent
+	url = https://github.com/mansourMP/codex-skill-telegram-remote-agent.git
