@@ -1,75 +1,41 @@
-# Codex Skills Portfolio
+# Codex Skills
 
-Public Codex skills workspace for practical, reusable, GitHub-publishable skills.
+A portfolio of practical Codex skills for real operator workflows — built from actual product operations, not generic AI theory.
 
-Path:
-- `/Users/mansur/codex skills from me`
+Each skill lives in its own repository. This is the index.
 
-This workspace is intentionally separate from any private product repo. The goal is to maintain a portfolio of public skills that reflect real operational use rather than generic AI theory.
+## Core Agent Operations
 
-## What Is Here
+- [`codex-skill-local-agent-runtime-debug`](https://github.com/mansourMP/codex-skill-local-agent-runtime-debug) — debugging local agent runtimes, worker claim failures, and queued-run issues
+- [`codex-skill-telegram-agent-ops`](https://github.com/mansourMP/codex-skill-telegram-agent-ops) — building and debugging Telegram-based agent workflows and bot operations
+- [`codex-skill-agent-connector-smoke-test`](https://github.com/mansourMP/codex-skill-agent-connector-smoke-test)
+- [`codex-skill-agent-launch-readiness`](https://github.com/mansourMP/codex-skill-agent-launch-readiness)
+- [`codex-skill-approval-policy-designer`](https://github.com/mansourMP/codex-skill-approval-policy-designer)
 
-This workspace currently contains **16 open-source-ready skills**.
+## Team Workflow Skills
 
-### Core Agent Operations
-- `local-agent-runtime-debug`
-- `telegram-agent-ops`
-- `agent-connector-smoke-test`
-- `agent-launch-readiness`
-- `approval-policy-designer`
+- [`codex-skill-business-ai-onboarding`](https://github.com/mansourMP/codex-skill-business-ai-onboarding) — onboarding non-technical teams to AI workflows with trust, approvals, and rollout planning
+- [`codex-skill-codex-for-ops-teams`](https://github.com/mansourMP/codex-skill-codex-for-ops-teams)
+- [`codex-skill-codex-for-accounting-workflows`](https://github.com/mansourMP/codex-skill-codex-for-accounting-workflows)
+- [`codex-skill-customer-support-triage`](https://github.com/mansourMP/codex-skill-customer-support-triage)
+- [`codex-skill-meeting-to-execution`](https://github.com/mansourMP/codex-skill-meeting-to-execution)
+- [`codex-skill-incident-comms-drafter`](https://github.com/mansourMP/codex-skill-incident-comms-drafter)
 
-### Team Workflow Skills
-- `business-ai-onboarding`
-- `codex-for-ops-teams`
-- `codex-for-accounting-workflows`
-- `customer-support-triage`
-- `meeting-to-execution`
-- `incident-comms-drafter`
+## Remote Control And Companion Skills
 
-### Remote Control And Companion Skills
-- `remote-ops-control`
-- `telegram-inbox-copilot`
-- `telegram-remote-agent`
-- `local-companion-setup`
+- [`codex-skill-remote-ops-control`](https://github.com/mansourMP/codex-skill-remote-ops-control)
+- [`codex-skill-telegram-inbox-copilot`](https://github.com/mansourMP/codex-skill-telegram-inbox-copilot)
+- [`codex-skill-telegram-remote-agent`](https://github.com/mansourMP/codex-skill-telegram-remote-agent)
+- [`codex-skill-local-companion-setup`](https://github.com/mansourMP/codex-skill-local-companion-setup)
 
-### Planning And Prioritization
-- `next-move-planner`
+## Planning And Prioritization
 
-## Recommended First Release Wave
+- [`codex-skill-next-move-planner`](https://github.com/mansourMP/codex-skill-next-move-planner)
 
-Start by publishing:
+## Related
 
-1. `local-agent-runtime-debug`
-2. `telegram-agent-ops`
-3. `agent-connector-smoke-test`
-4. `codex-for-ops-teams`
-5. `remote-ops-control`
+- [`codex-presence`](https://github.com/mansourMP/codex-presence) — Codex Presence custom pet for Codex Desktop
 
-This first wave shows runtime depth, connector realism, practical operations value, and differentiated experience.
+---
 
-## Repo Naming Pattern
-
-Use:
-- `codex-skill-<skill-name>`
-
-Examples:
-- `codex-skill-local-agent-runtime-debug`
-- `codex-skill-telegram-agent-ops`
-- `codex-skill-codex-for-ops-teams`
-- `codex-skill-remote-ops-control`
-
-## Publishing Notes
-
-- Each skill folder is intended to become its own GitHub repo.
-- Each real skill includes `SKILL.md`, `README.md`, `LICENSE`, and `agents/openai.yaml`.
-- Some skills also include `references/` and `scripts/` where that adds real operational value.
-
-## Workspace Rule
-
-Keep this folder public-safe:
-- no private product internals
-- no private infrastructure assumptions
-- no hype-only skills
-- no vague duplicates
-
-Use [CONTEXT.md](/Users/mansur/codex%20skills%20from%20me/CONTEXT.md) as the detailed handoff file.
+Maintained by [@mansourMP](https://github.com/mansourMP). Built while shipping [Empyralis](https://empyralis.ai), an AI-agent platform for small businesses.
